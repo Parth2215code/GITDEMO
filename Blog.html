@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Blog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .post-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .post {
+            background: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .post h1 {
+            margin-top: 0;
+        }
+
+        .food {
+            width: 300px;
+            border-radius: 20px;
+            display: block;
+            margin: 15px 0;
+        }
+
+        small {
+            color: gray;
+        }
+
+        .line {
+            width: 100%;
+            border: none;
+            height: 2px;
+            background-color: #ddd;
+            margin: 30px 0;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .feedback-box {
+            background: white;
+            padding: 20px;
+            margin: 40px auto;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        .feedback-box h3 {
+            margin-top: 20px;
+            margin-bottom: 5px;
+        }
+
+        .feedback-box label {
+            font-weight: bold;
+        }
+
+        .feedback-box input,
+        .feedback-box textarea {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .feedback-box button {
+            margin-top: 20px;
+            padding: 10px;
+            width: 100%;
+            background: #222;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .feedback-box button:hover {
+            background: #444;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>RECIPE PAGE OF BURGERS</h1>
+    <nav>
+        <a href="Blog.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Blog1.html" onclick="openRecipe('McAloo Tikki')"> MCALOO TKKI</a>
+        <a href="Blog2.html" onclick="openRecipe('MC VEGGIE')"> MCVEGGIE</a>
+        <a href="ReportUs.html">Feedback</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- McAloo Tikki -->
+    <a href="Blog1.html" class="post-link">
+    <div class="post">
+        <h1>McAloo Tikki</h1>
+        <img src="McAloo-tikki1.jpg" class="food" alt="McAloo Tikki Burger">
+
+        <h2>RECIPE OF MCALOO TIKKI</h2>
+        <small>Posted on Jan 10, 2026 by Admin</small>
+
+        <p>
+            Our McAloo Tikki Burger® patty is made of potatoes, peas, and warm spices.
+            Served in a toasted bun between slices of tomato, red onion and tangy tomato mayonnaise.
+            This completes the delectable burger!
+        </p>
+    </div>
+    </a>
+
+    <hr class="line">
+
+    <!-- McVeggie -->
+    <a href="Blog2.html" class="post-link">
+    <div class="post">
+        <h1>McVeggie</h1>
+        <img src="McVeggie.jpg" class="food" alt="McVeggie Burger">
+
+        <h2>RECIPE OF MCVEGGIE</h2>
+        <small>Posted on Jan 10, 2026 by Admin</small>
+
+        <p>
+            Your search for a veggie-loaded burger ends with this McDonald’s classic.
+            The patty is filled with potatoes, peas, carrots, and Indian spices,
+            topped with creamy mayo and crunchy lettuce from the Nilgiris.
+        </p>
+    </div>
+    </a>
+
+</div>
+
+<dialog id="infoDialog">
+    <h3>Welcome!</h3>
+    <p>Thanks for visiting my Burger Recipe Blog.</p>
+    <button onclick="closeDialog()">Close</button>
+</dialog>
+
+<button onclick="openDialog()">Open Dialog</button>
+
+
+
+
+<footer>
+    <p>&copy; 2026 My Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+<script>
+    function welcomeMessage() {
+        alert("Welcome to my Burger Recipe Blog!");
+    }
+
+    function openRecipe(name) {
+        alert("Opening recipe: " + name);
+    }
+
+    window.onload = welcomeMessage;
+    function openDialog() {
+        document.getElementById("infoDialog").showModal();
+    }
+
+    function closeDialog() {
+        document.getElementById("infoDialog").close();
+    }
+</script>
+
+</html>
