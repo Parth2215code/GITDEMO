@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger Recipe Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-warning" href="#">BURGER BLOG</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link active" href="Blog.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Recipes</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Blog1.html" >McAloo Tikki</a></li>
+            <li><a class="dropdown-item" href="Blog2.html" >McVeggie</a></li>
+          </ul>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <button class="btn btn-warning btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#infoModal">SUBSCRIBE</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="burgerCarousel" class="carousel slide carousel-fade mb-5 shadow" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#burgerCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#burgerCarousel" data-bs-slide-to="1"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=1200" class="d-block w-100 object-fit-cover" style="height: 500px;" alt="McAloo Tikki">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+        <h2 class="display-4 fw-bold">McAloo Tikki</h2>
+        <p>The golden potato classic, now in your kitchen.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?q=80&w=1200" class="d-block w-100 object-fit-cover" style="height: 500px;" alt="McVeggie">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+        <h2 class="display-4 fw-bold">McVeggie</h2>
+        <p>Loaded with fresh vegetables and creamy mayo.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#burgerCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#burgerCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<div class="container py-4">
+  <div class="row justify-content-center text-center mb-5">
+    <div class="col-lg-8">
+      <h1 class="display-3 fw-bold text-dark">BURGER RECIPES</h1>
+      <p class="lead text-muted">Master the art of the perfect burger with our step-by-step guides.</p>
+      <hr class="w-25 mx-auto border-warning border-3 opacity-100">
+    </div>
+  </div>
+
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-5">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="McAloo-tikki1.jpg" class="card-img-top p-3 rounded-5" alt="McAloo Tikki">
+        <div class="card-body text-center">
+          <h3 class="card-title fw-bold">McAloo Tikki</h3>
+          <p class="card-text text-secondary">A potato and peas patty served with tomato, red onion, and tangy tomato mayo.</p>
+          <div class="d-grid gap-2">
+            <a href="Blog1.html" class="btn btn-dark">View Full Recipe</a>
+            <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#infoModal">Quick Info</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-5">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="McVeggie.jpg" class="card-img-top p-3 rounded-5" alt="McVeggie">
+        <div class="card-body text-center">
+          <h3 class="card-title fw-bold">McVeggie</h3>
+          <p class="card-text text-secondary">A veggie patty with carrots, peas, and Indian spices, topped with creamy mayo.</p>
+          <div class="d-grid gap-2">
+            <a href="Blog2.html" class="btn btn-dark">View Full Recipe</a>
+            <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#infoModal">Quick Info</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 shadow">
+      <div class="modal-header bg-warning text-dark border-0">
+        <h5 class="modal-title fw-bold" id="infoModalLabel">Welcome to Burger BLOG!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4 text-center">
+        <p class="mb-4">Get the latest recipes and burger-making tips delivered straight to your inbox.</p>
+        <div class="input-group mb-3">
+          <input type="email" class="form-control" placeholder="Enter your email" aria-label="Email">
+          <button class="btn btn-dark" type="button">Join Now</button>
+        </div>
+        <small class="text-muted"></small>
+      </div>
+      <div class="modal-footer border-0 justify-content-center">
+        <button type="button" class="btn btn-link text-decoration-none text-muted" data-bs-dismiss="modal">I'll check later</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+    <p class="mb-0">&copy; 2026 Burger Recipe Blog | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

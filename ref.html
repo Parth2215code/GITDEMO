@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Blog</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      margin: 20px;
+    }
+
+    .posts {
+      flex: 3;
+      margin-right: 20px;
+    }
+
+    .post {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+
+    .post h2 {
+      margin-top: 0;
+    }
+
+    .post small {
+      color: gray;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: white;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Blogging Page</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="posts">
+    <div class="post">
+      <h2>My First Blog Post</h2>
+      <small>Posted on Jan 10, 2026 by Admin</small>
+      <p>
+        This is a sample blog post. Blogging is a great way to share knowledge,
+        experiences, and ideas with the world.
+      </p>
+    </div>
+
+    <div class="post">
+      <h2>Why Blogging is Important</h2>
+      <small>Posted on Jan 12, 2026 by Admin</small>
+      <p>
+        Blogging helps build authority, improves SEO, and connects you with your audience.
+      </p>
+    </div>
+  </div>
+
+  <aside class="sidebar">
+    <h3>About Me</h3>
+    <p>Hello! I am a blogger who loves writing about tech and life.</p>
+
+    <h3>Categories</h3>
+    <ul>
+      <li>Technology</li>
+      <li>Education</li>
+      <li>Lifestyle</li>
+    </ul>
+  </aside>
+
+</div>
+
+<footer>
+  <p>© 2026 My Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

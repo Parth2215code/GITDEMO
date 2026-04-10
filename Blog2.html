@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recipe of MC VEGGIE</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1000px;
+      margin: 25px auto;
+      gap: 20px;
+    }
+
+    .posts {
+      flex: 3;
+    }
+
+    .post {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .post img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+
+    .post h2 {
+      margin-top: 0;
+      color: #2e7d32;
+    }
+
+    .post h3 {
+      margin-top: 25px;
+      color: #333;
+    }
+
+    .post small {
+      color: gray;
+    }
+
+    .post ul,
+    .post ol {
+      padding-left: 20px;
+    }
+
+    .post table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    .post th,
+    .post td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    .post th {
+      background: #f7f7f7;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: white;
+      padding: 18px;
+      border-radius: 10px;
+      height: fit-content;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .sidebar h3 {
+      margin-top: 0;
+      color: #2e7d32;
+    }
+
+    figure {
+      margin: 20px 0;
+    }
+
+    figcaption {
+      font-size: 14px;
+      color: gray;
+      text-align: center;
+      margin-top: 5px;
+    }
+
+    .highlight {
+      background-color: lightgreen;
+      color: black;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>RECIPE PAGE OF MC VEGGIE</h1>
+  <nav>
+    <a href="Blog.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Blog1.html">McAloo Tikki</a>
+    <a href="Blog2.html">McVeggie</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="posts">
+    <div class="post">
+      <h2>Do You Know the Recipe of McVeggie?</h2>
+      <small>Posted on Jan 10, 2026 by Admin</small>
+
+      <figure>
+        <img src="McVeggie.jpg" alt="McVeggie Burger">
+        <figcaption>McVeggie – Loaded Vegetable Burger</figcaption>
+      </figure>
+
+      <p>
+        <tt>McVeggie</tt> is a wholesome <em>vegetarian burger</em> made with
+        <i>fresh vegetables</i> and healthy ingredients.
+        <br>
+        <blink>Healthy Choice!</blink>
+      </p>
+
+      <h3>Ingredients</h3>
+      <ul>
+        <li>Boiled potatoes</li>
+        <li>Carrots and peas</li>
+        <li>French beans</li>
+        <li>Bread crumbs</li>
+        <li>Salt & pepper</li>
+        <li>Burger buns</li>
+        <li>Lettuce & mayonnaise</li>
+      </ul>
+
+      <h3>Recipe Steps</h3>
+      <ol>
+        <li>Mash vegetables and mix with spices.</li>
+        <li>Add bread crumbs for binding.</li>
+        <li>Shape into patties.</li>
+        <li>Shallow fry until crisp and golden.</li>
+        <li>Toast burger buns lightly.</li>
+        <li>Assemble patty with lettuce and mayo.</li>
+        <li>Serve hot and fresh.</li>
+      </ol>
+
+      <h3>Cooking Time</h3>
+      <table>
+        <tr>
+          <th>Preparation</th>
+          <th>Cooking</th>
+        </tr>
+        <tr>
+          <td>20 Minutes</td>
+          <td>12 Minutes</td>
+        </tr>
+      </table>
+
+      <p>
+        Vegetable formula: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub><br>
+        Serving size: 300 cm<sup>3</sup>
+      </p>
+
+    </div>
+  </div>
+
+  <aside class="sidebar">
+    <h3>About This Recipe</h3>
+    <p>
+      McVeggie is a
+      <mark class="highlight">nutritious and filling burger option</mark>
+      with <em>great taste</em>.
+    </p>
+
+    <h3>McVeggie Recipe Video</h3>
+    <video width="100%" controls>
+      <source src="mcveggie-video.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+
+    <h3>Recipe PDF</h3>
+    <embed src="RECIPE.pdf" type="application/pdf" width="100%" height="300">
+
+    <h3>Related Recipe (Embedded HTML Page)</h3>
+    <embed src="Blog1.html" type="text/html" width="100%" height="300">
+
+  </aside>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 My Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
